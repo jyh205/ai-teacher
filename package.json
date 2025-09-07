@@ -1,0 +1,17 @@
+{
+  "name": "ai-teacher",
+  "version": "1.0.0",
+  "description": "AI智能老师 - 题目分析与批注系统",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'",
+    "deploy": "vercel"
+  },
+  "dependencies": {
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.0.7"
+  }
+}

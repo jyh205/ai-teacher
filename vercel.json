@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/analyze.js": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "THIRD_PARTY_API_KEY": "@thirdparty-api-key",
+    "THIRD_PARTY_BASE_URL": "https://your-thirdparty-api.com/v1"
+  }
+}
